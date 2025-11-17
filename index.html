@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatos</title>
+    
+    <link rel="stylesheet" href="index.css">
+    <script>
+        function copiarEmail() {
+            const email = "davidferreiraf7@gmail.com";
+            navigator.clipboard.writeText(email).then(() => {
+                alert("E-mail copiado para a área de transferência!");
+            }).catch(err => {
+                alert("Erro ao copiar o e-mail: " + err);
+            });
+        }
+    </script>
+</head>
+<body>
+    <div class="Contatos">
+        <img src="projeto.dff.jpg" alt="icone">
+        <h1> David Ferreira <span translate="no"> Analista Financeiro </span></h1>
+        <a href="https://wa.me/5511984032292">Whatsapp</a>
+        <a href="#" onclick="copiarEmail()">E-mail</a>
+        <a href="https://www.linkedin.com/in/david-ferreira-7a87a0b5/?isSelfProfile=false">LinkedIn</a>
+    
+
+    </div> 
+</body>
+</html>
